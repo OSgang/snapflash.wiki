@@ -2,6 +2,8 @@
 
 
 # Table of Contents (./Bussiness-Canvas)
-[BC](https://github.com/OSgang/snapflash/wiki/Bussiness-Canvas)
+[Business Canvas](https://github.com/OSgang/snapflash/wiki/Bussiness-Canvas)
 
-[MR](https://github.com/OSgang/snapflash/wiki/Market-Research)
+[Market Research](https://github.com/OSgang/snapflash/wiki/Market-Research)
+
+[MVP Features](https://github.com/OSgang/snapflash/wiki/MVP-Features)
