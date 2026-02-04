@@ -7,3 +7,5 @@
 [Market Research](https://github.com/OSgang/snapflash/wiki/Market-Research)
 
 [MVP Features](https://github.com/OSgang/snapflash/wiki/MVP-Features)
+
+[User Flows](https://github.com/OSgang/snapflash/wiki/User-Flows)
