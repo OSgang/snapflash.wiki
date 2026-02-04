@@ -1,6 +1,3 @@
-# Project Overview
-
-
 # Table of Contents (./Bussiness-Canvas)
 [Business Canvas](https://github.com/OSgang/snapflash/wiki/Bussiness-Canvas)
 
