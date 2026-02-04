@@ -1,10 +1,10 @@
-# Table of Contents (./Bussiness-Canvas)
+# Table of Contents
 
 [Project Overview](https://github.com/OSgang/snapflash/wiki/1.-Project-Overview)
 
-[Business Canvas](https://github.com/OSgang/snapflash/wiki/Bussiness-Canvas)
-
 [Market Research](https://github.com/OSgang/snapflash/wiki/Market-Research)
+
+[Business Canvas](https://github.com/OSgang/snapflash/wiki/Bussiness-Canvas)
 
 [MVP Features](https://github.com/OSgang/snapflash/wiki/MVP-Features)
 
