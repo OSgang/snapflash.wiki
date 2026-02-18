@@ -37,7 +37,7 @@ The following details the specific features selected for the first initial relea
 - **Description:** Users take a photo of a document or upload an existing image which contains text. The system processes the image data into raw text.
 - **Reason:** This feature helps differentiate the product from other products currently on the market.
 
-### 2. Tap to Select Vocabulary 
+### 2. Tap to Select
 
 - **Description:** The system displays the text after OCR processing, allowing the user to highlight the specific word or phrase that they want to learn.
 - **Reason:** This helps users select words directly from the text without typing them manually.
