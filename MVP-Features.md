@@ -11,7 +11,7 @@ The following outlines the feature prioritization based on the Impact-Effort Mat
 
 ### Major Projects (High Impact, High Effort) 
 
-- **OCR:** Capture photos and extract text from those images.
+- **OCR (Optical Character Recognition):** Capture photos and extract text from those images.
 - **Quick Add:** Tap on a word to add it to a Flashcard.
 - **Auto-fill:** Automatically look up dictionary data and fill in necessary vocabulary information.
 - **Text to Speech:** Audio generation for vocabulary.
