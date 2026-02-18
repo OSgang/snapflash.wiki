@@ -16,12 +16,12 @@ The following outlines the feature prioritization based on the Impact-Effort Mat
 - **Auto-fill:** Automatically look up dictionary data and fill in necessary vocabulary information.
 - **Text to Speech:** Audio generation for vocabulary.
 
-### Fill-ins (Low Impact, Low Effort)
+### Fill-in (Low Impact, Low Effort)
 
 - **Image Editing:** Edit photos before OCR.
 - **History:** Save images from previous scans.
 
-### Time Waster (Low Impact, High Effort)
+### Thankless Tasks (Low Impact, High Effort)
 
 - **AI Suggestion:** Use AI to suggest words to add to Flashcards.
 - **Leaderboards:** Rankings between users.
