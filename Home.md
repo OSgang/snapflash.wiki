@@ -2,7 +2,7 @@
 
 [Project Overview](https://github.com/OSgang/snapflash/wiki/1.-Project-Overview)
 
-[Market Research](https://github.com/OSgang/snapflash/wiki/Market-Research)
+[Market Research](https://github.com/OSgang/snapflash/wiki/2.-Market-Research)
 
 [Business Canvas](https://github.com/OSgang/snapflash/wiki/Bussiness-Canvas)
 
