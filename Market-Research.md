@@ -1,4 +1,4 @@
-[DRAFT] The following discusses other learning apps currently popular on the Google Play Store.
+The following discusses other learning apps currently popular on the Google Play Store.
 
 ## Flashcards: Learn Languages ([Lexilize](https://play.google.com/store/apps/dev?id=6799722220151866043))
 
@@ -25,3 +25,12 @@
 - Supports premade decks.
 - This app allows the user to write as a form of memorization.
 - Supports workspaces for organization.
+
+## Space: Spaced Repetition [Space Flashcards](https://play.google.com/store/apps/developer?id=Space+Flashcards)
+
+- Simple spaced repetition based app
+- It has community decks
+- The app supports synchronization of the user's flashcards.
+- Integrated AI assisted learning
+
+
