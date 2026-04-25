@@ -42,7 +42,7 @@ erDiagram
 
 
 # REALTIONAL MAPPING
-```
+```plantuml
 @startuml
 
 entity Users {
