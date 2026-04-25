@@ -40,3 +40,49 @@ erDiagram
         TIMESTAMP createdAt
     }
 
+@startuml
+
+entity Users {
+  * userId : UUID
+  --
+  email : text
+  userName : text
+  passWord_hash : text
+  createdAt : timestamp
+}
+
+entity Decks {
+  * deckId : UUID
+  --
+  userId : UUID
+  deckName : text
+  description : text
+  createdAt : timestamp
+  lastUpdate : timestamp
+}
+
+entity FlashCards {
+  * flashcardId : UUID
+  --
+  deckId : UUID
+  word : text
+  translation : text
+  definition : text
+  createdAt : timestamp
+  lastUpdate : timestamp
+}
+
+entity ScanHistory {
+  * historyId : UUID
+  --
+  userId : UUID
+  imageURL : text
+  extractedText : text
+  createdAt : timestamp
+}
+
+Users ||--o{ Decks
+Users ||--o{ ScanHistory
+Decks ||--o{ FlashCards
+
+@enduml
